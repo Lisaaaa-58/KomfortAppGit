@@ -1,19 +1,18 @@
-# Комфорт — подсистема «Продукция» (C#, WPF, .NET 8, Microsoft SQL Server)
+# Комфорт — подсистема «Продукция» 
 
-Требуется Windows, .NET 8 SDK и SQL Server (LocalDB, Express или полноценный).
+Требуется Windows, .NET 8 SDK и SQL Server.
 
 ## 1. База данных
 Ничего запускать вручную не нужно: при старте приложение само подключается к SQL Server
 (сначала к серверу из `appsettings.json`, затем пробует `(localdb)\MSSQLLocalDB`, `localhost`, `.\SQLEXPRESS`),
-создаёт базу `Komfort`, если её нет, и загружает таблицы и данные (20 изделий, 12 цехов, 130 связей).
-Для работы нужен любой SQL Server: LocalDB ставится вместе с Visual Studio
-(Visual Studio Installer → Изменить → «Хранилище и обработка данных»).
+создаёт базу `Komfort`, если её нет, и загружает таблицы и данные.
+Для работы нужен любой SQL Server.
 
 Для ручного создания базы (например, для проверки в SSMS) есть `database/komfort_mssql.sql`.
 ER-диаграмма: `docs/er_diagram.pdf`. Из СУБД: SSMS → Databases → Komfort → Database Diagrams → New Diagram → печать в PDF.
 
 ## 2. Приложение
-Откройте `Komfort.sln` в Visual Studio 2022 (не отдельный .csproj!) и нажмите F5.
+Откройте `Komfort.sln` в Visual Studio 2022  и нажмите F5.
 Строка подключения — в `Komfort.App/appsettings.json` (по умолчанию LocalDB, Windows-аутентификация).
 Для другого сервера замените `Server=...` (и логин/пароль, если нужна SQL-аутентификация).
 
