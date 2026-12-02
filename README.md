@@ -89,17 +89,6 @@ KomfortAppGit/
 └── README.md                 # Документация проекта
 ```
 
-##  Требования для запуска
-
-Перед запуском приложения необходимо установить:
-
-1. **Windows 10 или Windows 11**.
-2. **.NET 8 SDK** — [скачать](https://dotnet.microsoft.com/download/dotnet/8.0).
-3. **Visual Studio 2022** — [скачать](https://visualstudio.microsoft.com/ru/).
-4. **Microsoft SQL Server** — [скачать](https://www.microsoft.com/ru-ru/sql-server/sql-server-downloads).
-
-Для удобной работы с базой данных рекомендуется установить SQL Server Management Studio (SSMS).
-
 ##  Установка и запуск
 
 ### 1. Клонирование репозитория
