@@ -1,0 +1,33 @@
+<UserControl x:Class="Komfort.App.Pages.WorkshopListPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <DockPanel Margin="24,20">
+        <StackPanel DockPanel.Dock="Top" HorizontalAlignment="Center" Margin="0,0,0,12">
+            <TextBlock Style="{StaticResource PageTitle}" Text="Цеха для производства"
+                       HorizontalAlignment="Center" />
+            <TextBlock x:Name="ProductNameTextBlock" FontSize="16" FontWeight="Bold"
+                       HorizontalAlignment="Center" Margin="0,4,0,0" TextWrapping="Wrap" />
+        </StackPanel>
+        <Button DockPanel.Dock="Bottom" Style="{StaticResource SecondaryButton}" Content="Назад"
+                HorizontalAlignment="Center" Margin="0,14,0,0" Click="BackButton_Click" />
+        <TextBlock x:Name="EmptyTextBlock" DockPanel.Dock="Bottom" Visibility="Collapsed"
+                   HorizontalAlignment="Center" Margin="0,8,0,0"
+                   Text="Для этой продукции цеха не назначены." />
+        <DataGrid x:Name="WorkshopsDataGrid" AutoGenerateColumns="False" IsReadOnly="True"
+                  CanUserAddRows="False" HeadersVisibility="Column" RowHeight="30"
+                  GridLinesVisibility="Horizontal" BorderBrush="{StaticResource AccentBrush}">
+            <DataGrid.ColumnHeaderStyle>
+                <Style TargetType="DataGridColumnHeader">
+                    <Setter Property="Background" Value="{StaticResource AdditionalBrush}" />
+                    <Setter Property="FontWeight" Value="Bold" />
+                    <Setter Property="Padding" Value="8,6" />
+                </Style>
+            </DataGrid.ColumnHeaderStyle>
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Название цеха" Binding="{Binding WorkshopName}" Width="*" />
+                <DataGridTextColumn Header="Количество человек" Binding="{Binding StaffCount}" Width="190" />
+                <DataGridTextColumn Header="Время в цехе, ч" Binding="{Binding HoursText}" Width="160" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</UserControl>

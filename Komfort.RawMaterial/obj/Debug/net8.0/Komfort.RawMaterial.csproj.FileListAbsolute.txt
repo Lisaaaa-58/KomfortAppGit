@@ -1,0 +1,12 @@
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\bin\Debug\net8.0\Komfort.RawMaterial.deps.json
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\bin\Debug\net8.0\Komfort.RawMaterial.dll
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\bin\Debug\net8.0\Komfort.RawMaterial.pdb
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.csproj.AssemblyReference.cache
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.AssemblyInfoInputs.cache
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.AssemblyInfo.cs
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.csproj.CoreCompileInputs.cache
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.dll
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\refint\Komfort.RawMaterial.dll
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\Komfort.RawMaterial.pdb
+C:\Users\Lissaa\Desktop\college\Лузгина\Komfort_csharp_sqlserver\Komfort.RawMaterial\obj\Debug\net8.0\ref\Komfort.RawMaterial.dll
